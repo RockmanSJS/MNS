@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b09">
+  <meta name="description" content="MNS — Miserável Nerd Statistics. Telemetria de hardware em tempo real no celular, tablet ou navegador.">
+  <title>MNS — Miserável Nerd Statistics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="grid-bg"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Página inicial do MNS">
+      <span class="brand-mark">MNS</span>
+      <span class="brand-status"><i></i> ONLINE</span>
+    </a>
+
+    <nav>
+      <a href="#recursos">Recursos</a>
+      <a href="#como-usar">Como usar</a>
+      <a href="#download">Download</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">PUBLIC BETA · WINDOWS</span>
+        <h1>MONITORE SEU PC.<br><span>SEM TIRAR OS OLHOS DO JOGO.</span></h1>
+        <p class="lead">
+          O MNS transforma qualquer celular, tablet ou navegador em uma tela de telemetria
+          para acompanhar FPS, temperaturas e uso do hardware em tempo real.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#download">BAIXAR MNS</a>
+          <a class="button secondary" href="#como-usar">VER COMO FUNCIONA</a>
+        </div>
+
+        <div class="compatibility">
+          <span>Windows 10 e 11</span>
+          <span>Conexão local</span>
+          <span>Sem aplicativo no celular</span>
+        </div>
+      </div>
+
+      <div class="telemetry-panel" aria-label="Exemplo visual da interface do MNS">
+        <div class="panel-header">
+          <div>
+            <strong>MNS // LIVE TELEMETRY</strong>
+            <small>HOST CONNECTED</small>
+          </div>
+          <span class="pulse"></span>
+        </div>
+
+        <div class="metrics">
+          <article class="metric featured">
+            <span>FPS</span>
+            <strong>165</strong>
+            <small>FRAME RATE</small>
+          </article>
+          <article class="metric">
+            <span>CPU</span>
+            <strong>34<em>%</em></strong>
+            <small>62°C</small>
+          </article>
+          <article class="metric">
+            <span>GPU</span>
+            <strong>97<em>%</em></strong>
+            <small>68°C</small>
+          </article>
+          <article class="metric">
+            <span>RAM</span>
+            <strong>12.4<em> GB</em></strong>
+            <small>32 GB TOTAL</small>
+          </article>
+        </div>
+
+        <div class="chart">
+          <div class="chart-title"><span>FRAMETIME</span><strong>6.1 ms</strong></div>
+          <svg viewBox="0 0 640 160" role="img" aria-label="Gráfico ilustrativo de frametime">
+            <polyline points="0,105 28,102 55,108 85,86 115,91 145,70 176,78 205,59 235,72 264,62 295,93 324,81 353,96 382,69 411,73 440,52 470,66 499,56 529,78 558,61 587,67 615,47 640,55"/>
+          </svg>
+          <div class="chart-scale"><span>60s</span><span>AGORA</span></div>
+        </div>
+
+        <div class="sensor-line">
+          <span>CPU: Intel Core</span>
+          <span>GPU: Radeon / GeForce</span>
+          <span>LATENCY: LOCAL</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="recursos">
+      <div class="section-heading">
+        <span>01 // RECURSOS</span>
+        <h2>TELEMETRIA FEITA PARA UMA SEGUNDA TELA</h2>
+      </div>
+
+      <div class="feature-grid">
+        <article>
+          <b>01</b>
+          <h3>FPS E FRAMETIME</h3>
+          <p>Acompanhe desempenho em tempo real enquanto joga.</p>
+        </article>
+        <article>
+          <b>02</b>
+          <h3>CPU E GPU</h3>
+          <p>Uso, temperaturas e informações essenciais do hardware.</p>
+        </article>
+        <article>
+          <b>03</b>
+          <h3>CELULAR OU TABLET</h3>
+          <p>Abra pelo navegador. Nenhum aplicativo adicional é necessário.</p>
+        </article>
+        <article>
+          <b>04</b>
+          <h3>CONEXÃO LOCAL</h3>
+          <p>Os dados ficam na sua rede, com acesso rápido por QR Code.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section process" id="como-usar">
+      <div class="section-heading">
+        <span>02 // COMO USAR</span>
+        <h2>INSTALE. LEIA O QR CODE. MONITORE.</h2>
+      </div>
+
+      <div class="steps">
+        <article><span>1</span><h3>INSTALE</h3><p>Execute o instalador do MNS no computador.</p></article>
+        <article><span>2</span><h3>ABRA A CENTRAL</h3><p>O MNS identifica a conexão e mostra o QR Code.</p></article>
+        <article><span>3</span><h3>CONECTE</h3><p>Leia o código com um dispositivo na mesma rede.</p></article>
+        <article><span>4</span><h3>JOGUE</h3><p>Deixe a telemetria aberta em sua segunda tela.</p></article>
+      </div>
+    </section>
+
+    <section class="download-section" id="download">
+      <div>
+        <span class="eyebrow">VERSÃO ATUAL</span>
+        <h2>MNS 1.5.2<br>PUBLIC BETA</h2>
+        <p>Primeira versão pública para testes em diferentes configurações de hardware.</p>
+      </div>
+      <div class="download-card">
+        <div class="download-meta">
+          <span>WINDOWS 10 / 11</span>
+          <span>64-BIT</span>
+        </div>
+        <!-- Substitua o endereço abaixo pelo link da Release no GitHub -->
+        <a class="button primary full" href="https://github.com/SEU-USUARIO/SEU-REPOSITORIO/releases/latest" target="_blank" rel="noopener">
+          BAIXAR INSTALADOR
+        </a>
+        <small>Ao baixar, você concorda em utilizar uma versão beta sujeita a correções.</small>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-heading">
+        <span>03 // FAQ</span>
+        <h2>PERGUNTAS FREQUENTES</h2>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>Preciso instalar um aplicativo no celular?</summary>
+          <p>Não. A interface é aberta diretamente pelo navegador do celular ou tablet.</p>
+        </details>
+        <details>
+          <summary>O celular precisa estar na mesma rede do computador?</summary>
+          <p>Sim. Nesta versão, o MNS utiliza a rede local para entregar a telemetria.</p>
+        </details>
+        <details>
+          <summary>O MNS funciona no Windows 10?</summary>
+          <p>O MNS foi preparado para Windows 10 e Windows 11, mas a versão pública ainda está em fase de validação com diferentes hardwares.</p>
+        </details>
+        <details>
+          <summary>Por que o Windows pode exibir um alerta?</summary>
+          <p>Aplicativos novos e ainda não assinados digitalmente podem gerar avisos de reputação no Windows. Baixe sempre pela página oficial do projeto.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <strong>MNS</strong>
+      <span>Miserável Nerd Statistics</span>
+    </div>
+    <p>EVERY FRAME MATTERS.</p>
+    <span>© <span id="year"></span> MNS</span>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
